@@ -1,20 +1,17 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Pathogeniu Histopathology Research Preview
 
-# Run and deploy your AI Studio app
+This repository currently contains a **research-workflow UI prototype**, not a trained or validated histopathology AI system. No model is connected and the application does not detect malignancy, generate diagnostic findings, or support patient-care decisions.
 
-This contains everything you need to run your app locally.
+## Run locally
 
-View your app in AI Studio: https://ai.studio/apps/drive/1045sxGg0E6EA2Ij0jFASV-gW8eASoR3A
+Prerequisite: Node.js.
 
-## Run Locally
+1. Install dependencies with `npm install`.
+2. Start the development server with `npm run dev`.
+3. Open `http://localhost:3000`.
 
-**Prerequisites:**  Node.js
+The prototype accepts PNG, JPG, and WebP images up to 25 MB for a browser-local preview. Images are not uploaded or persisted. Whole-slide formats such as SVS, TIFF, and NDPI are not supported.
 
+## Scope and next steps
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+The current UI demonstrates image intake and a clinician-led review workflow only. A real research system would still require an appropriately governed, labeled dataset; a pathology-specific model and inference service; patient-data protections; and independent clinical and technical validation before any clinical use.
